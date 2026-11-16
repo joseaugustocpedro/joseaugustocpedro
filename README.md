@@ -1,194 +1,46 @@
-# Hi, I'm José Augusto Cevidanes Pedro 👋
+# José Augusto Cevidanes Pedro
 
-I'm an **Automation and Control Engineering student** at **IFSP – Campus Cubatão** and an **Electronics Technician**, with practical experience in **Industrial Automation, Embedded Systems, Electronics, Robotics and Technical Prototyping**.
+**Engenharia de Controle e Automação · Python · Sistemas Embarcados · Automação e Dados**
 
-I am interested in developing engineering solutions that integrate **hardware, software, automation and data**, with a focus on industrial and embedded applications.
+Sou estudante de Engenharia de Controle e Automação no **IFSP — Campus Cubatão** e técnico em Eletrônica pela Etec Aristóteles Ferreira. Gosto de trabalhar na conexão entre software e hardware: desenvolver uma aplicação, integrar componentes, testar o funcionamento e documentar o que realmente foi feito.
 
----
+Na monitoria do IFSP, desenvolvi e apliquei **6 roteiros técnicos (39 páginas)** e participei de práticas com robôs Dobot Magician, comunicação digital, esteira e sensores. Também mantenho projetos independentes em Python, desenvolvimento web e sistemas embarcados.
 
-## 👨‍💻 About Me
+📍 Santos, SP · [LinkedIn](https://www.linkedin.com/in/joseaugustocevidanespedro/) · [Lattes](http://lattes.cnpq.br/1304637551620762) · [E-mail](mailto:joseaugustocpedro@gmail.com)
 
-- 🎓 Automation and Control Engineering student at **IFSP – Campus Cubatão**
-- 🔧 Electronics Technician
-- ⚙️ Practical experience in industrial automation laboratories
-- 🤖 Experience with **Yokogawa Stardom PLCs, Logic Designer and Dobot Magician**
-- 🖨️ Experience with **3D printing and technical prototyping**
-- 💻 Embedded development using **Arduino Mega, C/C++, sensors, I2C and OLED displays**
-- 📐 3D modeling and prototyping with **Fusion 360**
-- 📊 Engineering analysis using **MATLAB, Scilab and Python**
-- 📍 Santos, São Paulo, Brazil
-- 🚀 Interested in opportunities involving **Industrial Automation, Embedded Systems, Electronics, Maintenance & Reliability and Engineering Projects**
+## Projetos em destaque
 
----
+| Projeto | O que foi desenvolvido | Tecnologias |
+| --- | --- | --- |
+| **[FoodFlow AI](https://github.com/joseaugustocpedro/foodflow-ai)** | Protótipo local de atendimento para pedidos fictícios: consultas rastreáveis, validação de titularidade e criação de solicitações com confirmação humana. Inclui [demonstração Windows](https://github.com/joseaugustocpedro/foodflow-ai/releases/tag/v1.0.0), documentação e testes. | Python, FastAPI, SQLite, JavaScript |
+| **[Controle de acesso biométrico](https://github.com/joseaugustocpedro/embedded-biometric-access-control)** | Protótipo acadêmico com sensor de impressão digital, versão ESP32 com interface web local e versão anterior em Arduino Mega. Trabalho em equipe, com os autores identificados no repositório. | ESP32, Arduino, C++, UART, HTML |
+| **[Rastreador de satélites LEO](https://github.com/joseaugustocpedro/artigo-qualif-rastreador-satelite)** | Ferramenta que consulta dados TLE e calcula janelas de visibilidade da ISS para uma estação terrestre em Santos. | Python, Skyfield, CelesTrak |
+| **[Monitor de frequência cardíaca](https://github.com/joseaugustocpedro/arduino-heart-rate-monitor)** | Protótipo educacional para aquisição de sinal, calibração de limiar e estimativa de BPM em display OLED. Não é dispositivo médico. | Arduino, C++, I²C, sensores |
+| **[Automação e analytics via Telegram](https://github.com/joseaugustocpedro/telegram-bet-bot)** | Bot com persistência em PostgreSQL, dashboard web, consultas agregadas e exportação CSV. Projeto educacional voltado à arquitetura e integração de dados. | Python, PostgreSQL, Flask, Telegram API |
 
-## ⚙️ Main Areas of Interest
+> **Escopo do FoodFlow AI:** desenvolvimento conduzido com assistência do Codex e revisão humana. Os cenários demonstrados são offline e utilizam dados fictícios; não foi executada inferência de um modelo de linguagem online. O projeto não possui vínculo com o iFood.
 
-- Industrial Automation
-- Embedded Systems
-- Electronics
-- Robotics
-- Instrumentation
-- Maintenance & Reliability
-- Engineering Analysis
-- Technical Prototyping
-- Hardware / Software Integration
-- Industrial Process Improvement
+## Experiência acadêmica
 
----
+**Bolsista de Monitoria Integrada — IFSP, Campus Cubatão (2026)**
 
-## 🛠️ Technologies & Tools
+- Criação e aplicação de **6 roteiros de laboratório**, totalizando **39 páginas**, sobre atividades de robótica e automação.
+- Programação e testes com **dois robôs Dobot Magician**, incluindo sincronização por *handshaking* e entradas/saídas digitais.
+- Integração de esteira transportadora, sensor fotoelétrico e sensor de cor; apoio a estudantes durante as atividades práticas.
 
-### Industrial Automation
-- Yokogawa Stardom
-- Logic Designer
-- PLCs
-- Dobot Magician
-- Dobot Studio
-- Industrial Automation
-- Preventive Maintenance
+## Ferramentas e áreas de atuação
 
-### Embedded Systems & Electronics
-- Arduino Mega
-- C / C++
-- Microcontrollers
-- Sensors
-- I2C Communication
-- OLED Displays
-- Electronics Prototyping
+**Software e dados:** Python, FastAPI, APIs REST, Git/GitHub, SQL, PostgreSQL, SQLite, HTML/CSS/JavaScript, Excel e Power BI.
 
-### Software & Engineering Analysis
-- Python
-- MATLAB
-- Scilab
-- Data Analysis
-- Technical Simulation
+**Automação e eletrônica:** C/C++, Arduino, ESP32, Dobot Magician, CLPs Yokogawa Stardom (laboratório), sensores, comunicação digital e impressão 3D.
 
-### CAD & Prototyping
-- Fusion 360
-- 3D Printing
-- Rapid Prototyping
+**Formação complementar:** Six Sigma White Belt concluído; Green Belt em andamento. Inglês avançado.
+
+## Outros trabalhos
+
+- **[QualifiC](https://ifqualific.com.br/):** website publicado para apresentar iniciativas de capacitação, cursos e infraestrutura técnica.
+- Projetos de monitoramento e integração de APIs também estão disponíveis na [lista de repositórios](https://github.com/joseaugustocpedro?tab=repositories).
 
 ---
 
-# 🚀 Featured Projects
-
-## 🔐 [Embedded Biometric Access Control](https://github.com/joseaugustocpedro/embedded-biometric-access-control)
-
-Embedded access control system developed using **Arduino Mega, fingerprint sensor, relay actuation and C/C++**.
-
-The project integrates:
-
-- biometric identification;
-- embedded programming;
-- sensors and actuators;
-- electronics;
-- access control logic;
-- hardware/software integration.
-
----
-
-## 🛰️ [LEO Satellite Tracking Tool](https://github.com/joseaugustocpedro/artigo-qualif-rastreador-satelite)
-
-Python-based engineering tool developed to predict **ISS/LEO satellite visibility windows, azimuth and elevation**.
-
-Technologies and concepts involved:
-
-- Python
-- Skyfield
-- TLE orbital data
-- CelesTrak
-- orbital tracking
-- ground station geometry
-- engineering analysis
-
-The software was developed in support of academic research on **LEO satellite tracking and visibility windows**.
-
----
-
-## ❤️ Heart Rate Monitoring Embedded Prototype
-
-Low-cost embedded system developed for heart rate monitoring using:
-
-- Arduino Mega
-- C++
-- sensors
-- I2C communication
-- OLED display
-- electronics prototyping
-- Fusion 360
-
-The project combined **embedded software, electronics and mechanical prototyping** into a functional engineering prototype.
-
-> Repository documentation in development.
-
----
-
-## 💻 [Telegram Automation & Analytics System](https://github.com/joseaugustocpedro/telegram-bet-bot)
-
-Python-based automation system developed with a focus on software architecture and resource efficiency.
-
-The project includes:
-
-- Telegram Bot API
-- Python
-- PostgreSQL
-- Flask
-- web dashboard
-- analytics
-- CSV export
-- webhook architecture
-- low-memory deployment strategies
-
-This project demonstrates experience with **backend development, databases, APIs, automation and cloud deployment**.
-
----
-
-## 🌐 [Full-Stack Monitoring Platform](https://github.com/joseaugustocpedro/polymarket-bot)
-
-Full-stack monitoring and alert platform integrating:
-
-- Python
-- FastAPI
-- React
-- REST APIs
-- Docker
-- databases
-- Telegram / Discord / email alerts
-- dashboard interface
-
-The project demonstrates experience with **API integration, backend/frontend architecture, automation and system monitoring**.
-
----
-
-# 🔬 Academic & Technical Experience
-
-My academic and technical activities also include:
-
-- technical documentation;
-- applied engineering research;
-- scientific publications;
-- laboratory technical support;
-- development of tutorials and educational materials;
-- support for engineering prototypes;
-- preventive maintenance activities;
-- hardware and software troubleshooting.
-
----
-
-# 📚 Research Interests
-
-I am particularly interested in projects involving:
-
-**Industrial Automation • Embedded Systems • Electronics • Robotics • Instrumentation • Control Systems • Engineering Applications**
-
----
-
-# 📫 Contact
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/joseaugustocevidanespedro/)
-- 📧 [joseaugustocpedro@gmail.com](mailto:joseaugustocpedro@gmail.com)
-- 💻 [GitHub](https://github.com/joseaugustocpedro)
-
----
-
-### Always interested in learning, building and applying technology to real engineering problems.
+**English:** Automation and Control Engineering student at IFSP (Brazil) and Electronics Technician. I build educational and independent projects connecting Python, APIs, embedded systems, robotics, and data. Interested in internship opportunities in software, applied AI, automation, and engineering.
