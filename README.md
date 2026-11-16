@@ -18,7 +18,7 @@ Na monitoria do IFSP, desenvolvi e apliquei **6 roteiros técnicos (39 páginas)
 | **[Monitor de frequência cardíaca](https://github.com/joseaugustocpedro/arduino-heart-rate-monitor)** | Protótipo educacional para aquisição de sinal, calibração de limiar e estimativa de BPM em display OLED. Não é dispositivo médico. | Arduino, C++, I²C, sensores |
 | **[Automação e analytics via Telegram](https://github.com/joseaugustocpedro/telegram-bet-bot)** | Bot com persistência em PostgreSQL, dashboard web, consultas agregadas e exportação CSV. Projeto educacional voltado à arquitetura e integração de dados. | Python, PostgreSQL, Flask, Telegram API |
 
-> **Escopo do FoodFlow AI:** desenvolvimento conduzido com assistência do Codex e revisão humana. Os cenários demonstrados são offline e utilizam dados fictícios; não foi executada inferência de um modelo de linguagem online. O projeto não possui vínculo com o iFood.
+
 
 ## Experiência acadêmica
 
